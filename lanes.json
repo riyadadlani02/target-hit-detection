@@ -1,0 +1,22 @@
+{
+ "title": "Master Control System",
+ "version_label": "v1.0",
+ "lanes": [
+  {"name": "Lane 1", "source": "demo.mp4", "target": "Fig11"},
+  {"name": "Lane 2", "source": null, "target": "Fig11"},
+  {"name": "Lane 3", "source": null, "target": "Fig11"},
+  {"name": "Lane 4", "source": null, "target": "Fig11"},
+  {"name": "Lane 5", "source": null, "target": "Fig12"}
+ ],
+ "targets": {
+  "Fig11": {"rings_cm": [[8, 4], [16, 3], [24, 2], [32, 1]], "outside_score": 0, "figure_score": 1,
+            "head": {"radius_cm": 10, "score": 5},
+            "classification": [[8, "Marksman"], [16, "First Class"], [24, "Standard"], [1000, "Fail"]],
+            "picture": "targets/Fig11.jpg", "picture_centre_px": [128.5, 259], "picture_px_per_cm": [5.85, 5.15]},
+  "Fig12": {"rings_cm": [[8, 3], [16, 2], [24, 1]], "outside_score": 0, "figure_score": 1,
+            "head": {"radius_cm": 8, "score": 4},
+            "classification": [[8, "Marksman"], [16, "First Class"], [24, "Standard"], [1000, "Fail"]],
+            "picture": "targets/Fig12.jpg", "picture_centre_px": [174, 215], "picture_px_per_cm": [7.46, 6.6]}
+ },
+ "detector": {}
+}
